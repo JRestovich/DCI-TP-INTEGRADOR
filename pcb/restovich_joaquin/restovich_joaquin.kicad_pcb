@@ -7,6 +7,15 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Réplica USB-C MicroLipoCharger")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "DCI - CESE 26Co2026")
+		(comment 1 "Autor: Joaquin Restovich")
+		(comment 2 "Original: Adafruit Industries / Limor Frie")
+		(comment 3 "Licencia: CC BY-SA 3.")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -66,8 +75,12 @@
 			(layer "B.Paste"
 				(type "Bottom Solder Paste")
 			)
-			(layer "B.SilkS"
+			(layer "dielectric 2"
 				(type "Bottom Silk Screen")
+				(thickness 0)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
 			)
 			(copper_finish "ENIG")
 			(dielectric_constraints no)
