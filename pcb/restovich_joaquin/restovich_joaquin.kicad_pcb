@@ -3194,6 +3194,7 @@
 		(property "Value" "JSTPH"
 			(at 0 5.8 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "02b42f98-8cee-4411-90b6-8cbc0a721e4b")
 			(effects
 				(font
@@ -4035,8 +4036,8 @@
 		)
 	)
 	(gr_rect
-		(start 92.75 119)
-		(end 125 141.2)
+		(start 92.725 119.225)
+		(end 124.725 141.225)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -4044,6 +4045,82 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "682d229b-6bd5-4cef-b4ad-637c141380f9")
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "20d10476-a78c-45a3-af48-778a2a71b729")
+		(pts
+			(xy 124.725 119.225) (xy 124.725 141.225)
+		)
+		(height 4.7)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 1)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "22 mm"
+			(at 128.275 130.225 90)
+			(layer "Dwgs.User")
+			(uuid "20d10476-a78c-45a3-af48-778a2a71b729")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "e5760739-5cfa-44ee-9998-a4ef45c2ed36")
+		(pts
+			(xy 92.725 119.225) (xy 124.725 119.225)
+		)
+		(height -4.025)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 1)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "32 mm"
+			(at 108.725 114.05 0)
+			(layer "Dwgs.User")
+			(uuid "e5760739-5cfa-44ee-9998-a4ef45c2ed36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 	)
 	(segment
 		(start 106.25 125.7)
