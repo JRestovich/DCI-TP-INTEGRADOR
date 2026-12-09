@@ -1,0 +1,17 @@
+Modelo: USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+Descargado: 2026-12-09
+Fuente: https://github.com/NabuCasa/yellow-3dshapes/blob/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+Descarga: https://raw.githubusercontent.com/NabuCasa/yellow-3dshapes/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+Procedencia declarada por NabuCasa: modelo de ai03-2725/Type-C.pretty, convertido con FreeCAD/KiCadStepUp.
+Fuente original: https://github.com/ai03-2725/Type-C.pretty
+Documentacion de procedencia: https://github.com/NabuCasa/yellow-3dshapes/blob/main/README.txt
+Modelo comunitario, no identificado como modelo certificado por HRO.
+SHA-256: f411d3d68f01cc82e818e0b4f8996ade52079af802cc1fdf169898b9e523423b
+Verificacion: estructura STEP de texto y geometria BREP presentes.
+Pendiente: cargar y comprobar alineacion con pads y cuerpo en KiCad; no se ha validado mecanicamente.
+
+Modelo JST correspondiente a CN2: S2B-PH-SM4-TB.
+Fuente del fabricante: https://www.jst-mfg.com/product/index.php?lang=en&series=199
+Tabla 3D/2D Data, fila 64 S2B-PH-SM4-TB, columna STEP.
+Descarga publicada: https://www.jst-mfg.com/product/index.php?doc=2&filename=S2B-PH-SM4-TB.zip&series=199&type=10
+El sitio devolvio HTTP 403 a la descarga automatica; el modelo JST no se ha descargado.
