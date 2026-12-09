@@ -24,6 +24,7 @@
 		(13 "F.Paste" user)
 		(15 "B.Paste" user)
 		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
 		(1 "F.Mask" user)
 		(3 "B.Mask" user)
 		(17 "Dwgs.User" user "User.Drawings")
@@ -2544,7 +2545,7 @@
 			(uuid "eced0498-bc6c-4b05-b6aa-a51bacece326")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0.2875 2.25 180)
+			(at 0.0125 0.15 180)
 			(layer "F.Fab")
 			(uuid "4f0559b9-e550-46d6-a8f9-76d4e6b5671f")
 			(effects
@@ -4073,6 +4074,66 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "682d229b-6bd5-4cef-b4ad-637c141380f9")
+	)
+	(gr_text "D-   GND"
+		(at 106.95 125.25 0)
+		(layer "F.SilkS")
+		(uuid "2043881e-06fb-413e-9f87-7be77449bb22")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "5V    D+   BAT"
+		(at 104.725 120.75 0)
+		(layer "F.SilkS")
+		(uuid "c8c05e84-5d92-4b52-93aa-06822156bed0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "VBAT"
+		(at 123.65 129.875 0)
+		(layer "B.SilkS")
+		(uuid "268c07d3-da78-406a-8667-1d608c4b4ae3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "MicroLipo USB-C\nRev 0.1\nJ. Restovich\nCC BY-SA 3.0"
+		(at 115.175 140.925 0)
+		(layer "B.SilkS")
+		(uuid "9bd30e65-8cad-4947-9b95-ca09ce25d9bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 123.675 131.675 0)
+		(layer "B.SilkS")
+		(uuid "c9d92f9b-cad7-438f-8dab-93d5fbe7ac46")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
 	)
 	(dimension
 		(type orthogonal)
