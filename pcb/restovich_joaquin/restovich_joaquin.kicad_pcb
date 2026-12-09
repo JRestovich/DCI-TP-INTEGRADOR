@@ -3220,7 +3220,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4088,7 +4088,7 @@
 		)
 	)
 	(gr_text "5V    D+   BAT"
-		(at 104.725 120.75 0)
+		(at 104.45 120.75 0)
 		(layer "F.SilkS")
 		(uuid "c8c05e84-5d92-4b52-93aa-06822156bed0")
 		(effects
