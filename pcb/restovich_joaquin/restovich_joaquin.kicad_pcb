@@ -2240,7 +2240,6 @@
 		(property "Reference" "U1"
 			(at -0.2625 2.55 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "c7740d56-3059-4d71-974f-f87e067eb056")
 			(effects
 				(font
