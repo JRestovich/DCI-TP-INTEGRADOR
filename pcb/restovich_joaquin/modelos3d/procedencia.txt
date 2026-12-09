@@ -1,17 +1,76 @@
-Modelo: USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
-Descargado: 2026-12-09
-Fuente: https://github.com/NabuCasa/yellow-3dshapes/blob/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
-Descarga: https://raw.githubusercontent.com/NabuCasa/yellow-3dshapes/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
-Procedencia declarada por NabuCasa: modelo de ai03-2725/Type-C.pretty, convertido con FreeCAD/KiCadStepUp.
-Fuente original: https://github.com/ai03-2725/Type-C.pretty
-Documentacion de procedencia: https://github.com/NabuCasa/yellow-3dshapes/blob/main/README.txt
-Modelo comunitario, no identificado como modelo certificado por HRO.
-SHA-256: f411d3d68f01cc82e818e0b4f8996ade52079af802cc1fdf169898b9e523423b
-Verificacion: estructura STEP de texto y geometria BREP presentes.
-Pendiente: cargar y comprobar alineacion con pads y cuerpo en KiCad; no se ha validado mecanicamente.
+Procedencia de los modelos 3D de los conectores
+Actualizado: 2026-12-09
 
-Modelo JST correspondiente a CN2: S2B-PH-SM4-TB.
-Fuente del fabricante: https://www.jst-mfg.com/product/index.php?lang=en&series=199
-Tabla 3D/2D Data, fila 64 S2B-PH-SM4-TB, columna STEP.
-Descarga publicada: https://www.jst-mfg.com/product/index.php?doc=2&filename=S2B-PH-SM4-TB.zip&series=199&type=10
-El sitio devolvio HTTP 403 a la descarga automatica; el modelo JST no se ha descargado.
+1. J3 - Conector USB-C HRO TYPE-C-31-M-12
+
+Archivo local: USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+Incorporado al proyecto: 2026-12-09
+Huella: Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12
+Ruta en KiCad: ${KIPRJMOD}/modelos3d/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+
+Fuente del archivo:
+https://github.com/NabuCasa/yellow-3dshapes/blob/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+Descarga directa:
+https://raw.githubusercontent.com/NabuCasa/yellow-3dshapes/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+
+Procedencia declarada por NabuCasa:
+Modelo original de ai03-2725/Type-C.pretty, convertido con FreeCAD/KiCadStepUp.
+https://github.com/ai03-2725/Type-C.pretty
+Documentación de esa procedencia:
+https://github.com/NabuCasa/yellow-3dshapes/blob/main/README.txt
+Es un modelo comunitario; no se identifica como modelo certificado por HRO.
+Página del fabricante del componente:
+https://www.krhro.com/Product-Details/726.html
+
+Metadatos del archivo:
+Producto: HRO TYPE-C-31-M-12 v4.
+Fecha registrada en la cabecera STEP: 2021-01-29T23:10:17.
+Generador: FreeCAD / Open CASCADE STEP processor 7.5 / KiCad StepUp.
+Tamaño: 212100 bytes.
+SHA-256: f411d3d68f01cc82e818e0b4f8996ade52079af802cc1fdf169898b9e523423b
+
+Transformación del modelo local registrada actualmente en el PCB:
+Escala XYZ: 1, 1, 1.
+Desplazamiento XYZ: -4.5, -3.5, 0 mm.
+Rotación XYZ: -90, 0, 0 grados.
+
+2. CN2 - Conector de batería JST S2B-PH-SM4-TB
+
+Archivo local: S2B-PH-SM4-TB.STEP
+Incorporado al proyecto: 2026-12-09
+Huella: Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal
+Ruta en KiCad: ${KIPRJMOD}/modelos3d/S2B-PH-SM4-TB.STEP
+
+Fuente oficial de referencia:
+https://www.jst-mfg.com/product/index.php?lang=en&series=199
+Tabla "3D/2D Data", fila "S2B-PH-SM4-TB", columna "STEP".
+Enlace de descarga publicado por el fabricante:
+https://www.jst-mfg.com/product/index.php?doc=2&filename=S2B-PH-SM4-TB.zip&series=199&type=10
+
+La descarga automática inicial devolvió HTTP 403. Posteriormente el usuario
+incorporó el archivo STEP al proyecto. Se verificó el archivo local; no se
+comparó su hash con una descarga independiente del ZIP del fabricante.
+
+Metadatos del archivo:
+Nombre interno: S2B-PH-SM4.STEP.
+Fecha registrada en la cabecera STEP: 2010-06-14T04:51:17.
+Generador: SwSTEP 2.0 / SolidWorks 2005235.
+Formato declarado: STEP AP214, AUTOMOTIVE_DESIGN.
+Tamaño: 311905 bytes.
+SHA-256: 4364800a0a72eb25b841ea4d9f43f6066322465c654a32fba508636d28ac6107
+
+Transformación del modelo local registrada actualmente en el PCB:
+Escala XYZ: 1, 1, 1.
+Desplazamiento XYZ: -8, 12.5, 0 mm.
+Rotación XYZ: -90, 0, 0 grados.
+
+Verificación y alcance
+
+Ambos archivos están presentes y asociados a sus huellas mediante rutas
+relativas al proyecto. Se verificaron sus tamaños, hashes SHA-256,
+delimitadores ISO-10303-21 y END-ISO-10303-21, y la presencia de geometría BREP.
+Esta comprobación no equivale a validar los sólidos en un programa CAD.
+Las transformaciones anteriores describen el estado guardado del PCB;
+no certifican la alineación ni las dimensiones de los componentes reales.
+La comprobación mecánica requiere contrastar los modelos con las huellas,
+los planos de los fabricantes y las piezas que se utilizarán.
