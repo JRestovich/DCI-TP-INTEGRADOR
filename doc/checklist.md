@@ -1,4 +1,4 @@
-Revisión de los archivos guardados: 2026-12-09.
+Revisión de los archivos guardados: 2026-12-10.
 
 **Nota sobre el código de evaluación:**
 
@@ -25,7 +25,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 | ✅ | Si se trata de la modalidad "Réplica", ¿dice réplica en el título? | El título incluye Replica. | SI |
 | ✅ | ¿El rótulo tiene el nombre del autor? | Autor: Joaquin Restovich. | SI |
 | ✅ | ¿El rótulo tiene información de la licencia? ¿La licencia es de uso libre como OHL, BSD, GPL o CC BY 4.0? | CC BY-SA 3.0. Falta completar la documentación y el archivo de licencia en la raíz. | SI |
-| ✅ | ¿Las referencias son consecutivas y sin saltos? Por ejemplo, R1, R2, R5, R6 (faltan R3 y R4). | Sin duplicados ni saltos; coinciden en esquemático y PCB. | SI |
+| ✅ | ¿Las referencias son consecutivas y sin saltos? Por ejemplo, R1, R2, R5, R6 (faltan R3 y R4). | Sin duplicados ni saltos. FID1–FID3 están en el esquemático y faltan en el PCB. | SI |
 | ✅ | ¿Están todos los campos de valor de los componentes completados correctamente? | Valores contrastados con el original; fabricante y código completo en campos separados. | SI |
 | ✅ | ¿Los campos de referencia y valor se ven claramente y no se superponen con otras cosas? | Revisión visual realizada. | SI |
 | ✅ | ¿Los componentes importantes, como semiconductores y conectores fuera de lo común, tienen código de catálogo? | U1, J2 y CN1 tienen campos ocultos Manufacturer y MPN. | SI |
@@ -55,7 +55,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 | ✅ | ¿Tiene notas adicionales con la terminación superficial elegida? | ENIG configurado y anotado en Dwgs.User. | SI |
 | ✅ | ¿Tiene notas adicionales con las grillas utilizadas, o las principales que utilizó? | Contorno: 1 mm, con origen en la esquina superior izquierda documentado. Grillas rápidas anotadas; falta unidad en «0.1». | SI |
 | ⬜ | Si es un multicapa, ¿colocó notas con la información del stackup? | No aplica: dos capas de cobre, sin capas internas. | SI |
-| ✅ | ¿Colocó en las notas qué fabricante consideró? | JLCPCB, dos capas, FR-4 y ENIG anotados. Corregir el encabezado «FICANTE DE REFERECIA». | SI |
+| ✅ | ¿Colocó en las notas qué fabricante consideró? | JLCPCB, dos capas, FR-4 y ENIG anotados. | SI |
 | ✅ | ¿Dibujó las cotas de las dimensiones principales del PCB (alto y ancho)? | Cotas de 33 × 22 mm en Dwgs.User. | SI |
 
 ## PCB - Borde
@@ -81,10 +81,10 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 
 | PASA | PCB - RELLENOS DE COBRE | Comentarios | ¿Se pide en la asignatura? |
 |------|------------------------|-------------|-----------------------------|
-| ❌ | ¿Analizó el balance de cobre? | Falta documentar el balance de cobre entre caras. | SI |
-| ❌ | ¿Utilizó rellenos de cobre, en especial para las tierras involucradas? | Sin zonas de cobre; faltan rellenos de GND. | SI |
-| ❌ | ¿Aplicó alivios térmicos? | Sin zonas de cobre; falta configurar y verificar alivios térmicos. | SI |
-| ❌ | ¿Los límites de las zonas de rellenos se superponen entre sí y con el borde o aplicó las sugerencias vistas en clase (siempre que la situación lo permita)? | Falta definir las zonas y revisar sus límites. | SI |
+| ✅ | ¿Analizó el balance de cobre? | Comparación visual entre caras, con rellenos GND en ambas. | SI |
+| ✅ | ¿Utilizó rellenos de cobre, en especial para las tierras involucradas? | Una zona GND por cara, rellenada y conectada a tierra. | SI |
+| ✅ | ¿Aplicó alivios térmicos? | Alivios de 0,5 mm en las zonas. U1.2 excluido de conexión a zona, con GND por pista. DRC sin errores. | SI |
+| ✅ | ¿Los límites de las zonas de rellenos se superponen entre sí y con el borde o aplicó las sugerencias vistas en clase (siempre que la situación lo permita)? | Contornos rectangulares simples, a 1 mm del borde en ambas caras. | SI |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Pistas
@@ -94,7 +94,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 | ✅ | ¿Configuró los anchos de pistas que usará en el diseño? | Predefinidos: 0,20 / 0,25 / 0,50 / 0,75 mm. Pistas actuales: 0,25 mm. |  |
 | ✅ | ¿Las pistas que ingresan a los pads tienen el ancho necesario para no deformarlos? | Pistas de 0,25 mm; pads USB de 0,30 mm de ancho mínimo. | SI |
 | ❌ | ¿Utilizó un ancho de pista acorde al tamaño de los pads, a las corrientes involucradas y que supere los límites de fabricación? | Falta justificar 0,25 mm para las corrientes y el fabricante elegidos. | SI |
-| ✅ | ¿Utilizó pistas a 45° siempre que pudo, en vez de pistas a 90° o a cualquier ángulo? | Los 111 segmentos son horizontales, verticales o a 45°. | SI |
+| ✅ | ¿Utilizó pistas a 45° siempre que pudo, en vez de pistas a 90° o a cualquier ángulo? | Los 113 segmentos son horizontales, verticales o a 45°. | SI |
 | ❌ | ¿El ruteo está prolijo? Por ejemplo, los trazos no tienen quiebres innecesarios, desprolijidades de trazos, segmentos sueltos, pistas descentradas, etc. | Revisar quiebres y segmentos de 0,007–0,10 mm. | SI |
 | ❌ | Para las pistas que llevan corrientes importantes, ¿realizó el cálculo del ancho necesario? | Falta calcular el ancho para la corriente máxima, considerando JP1. |  |
 | ❌ | Si tiene impedancia controlada, ¿aplicó el ancho necesario y documentó adecuadamente en PCB y en esquemático? | Pendiente evaluar los requisitos de D+/D− y justificar su aplicabilidad. |  |
@@ -114,7 +114,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 |------|-----------------------|-------------|-----------------------------|
 | ❌ | ¿Utilizó el mayor clearance posible que le permite el tipo de diseño? ¿Intentó subirlo? | Default: 0,20 mm. Falta revisar mayores separaciones donde haya espacio. | SI |
 | ❌ | ¿Configuró adecuadamente las reglas de diseño? | Falta contrastar los mínimos, incluida la serigrafía, con el fabricante. | SI |
-| ✅ | ¿Dejó al diseño con cero errores de DRC? | pcb/DRC.rpt (2026-12-09 20:30:54): cero infracciones, conexiones pendientes y errores de huellas; sin exclusiones. | SI |
+| ✅ | ¿Dejó al diseño con cero errores de DRC? | pcb/DRC.rpt (2026-12-10 00:25:14): cero infracciones, conexiones pendientes y errores de huellas; sin exclusiones DRC. | SI |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Serigrafía
@@ -122,7 +122,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 | PASA | PCB - SERIGRAFÍA | Comentarios | ¿Se pide en la asignatura? |
 |------|------------------|-------------|-----------------------------|
 | ✅ | ¿Todas las referencias se leen correctamente y están prolijas? | Referencias de 1 mm en F.SilkS; sin infracciones de serigrafía en el último DRC. | SI |
-| ✅ | ¿Ocultó las referencias de fiduciales y agujeros? | Referencias de H1–H4 y FID1–FID3 ocultas. | SI |
+| ✅ | ¿Ocultó las referencias de fiduciales y agujeros? | Referencias de H1–H4 ocultas. | SI |
 | ❌ | Para optimizar costos, muchas veces solo se aplica serigrafía de un solo lado, cuando realmente no es necesario aplicarla de ambos lados, o se puede pasar todo a una cara. ¿Analizó este tema? | Serigrafía en ambas caras. Falta documentar el criterio de costo y fabricación. | SI |
 | ✅ | ¿Agregó el nombre del circuito? | Texto MicroLipo USB-C en B.SilkS. | SI |
 | ✅ | ¿Agregó una fecha o un número de versión? | Texto Rev 0.1 en B.SilkS. | SI |
