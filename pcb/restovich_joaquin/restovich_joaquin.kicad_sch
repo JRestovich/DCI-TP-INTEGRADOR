@@ -2505,7 +2505,7 @@
 	)
 	(text_box "Upstream/Downstream Facing Port Setup:\n \nSet to UFP (Peripheral)\nAlso marks this as a USB 2.0 peripheral device\n\nFor DFP (Host) you need pullups\nhere instead of pulldowns"
 		(exclude_from_sim no)
-		(at 62.23 127 0)
+		(at 49.53 124.46 0)
 		(size 36.83 21.59)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2525,7 +2525,7 @@
 	)
 	(text_box "Load current is inversely proportional\nto the resistance between PROG and VSS terminals\n10K  = 100mA\n5.0K = 200mA\n2.0K = 500mA\n1.0K = 1000mA"
 		(exclude_from_sim no)
-		(at 113.03 127 0)
+		(at 90.17 127 0)
 		(size 43.18 17.78)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -4460,8 +4460,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "Puente de soldadura"
-			(at 94.488 105.41 90)
+		(property "Value" "Bridge"
+			(at 84.582 105.664 90)
 			(effects
 				(font
 					(size 1.27 1.27)
