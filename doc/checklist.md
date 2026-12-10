@@ -123,7 +123,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 |------|------------------|-------------|-----------------------------|
 | ✅ | ¿Todas las referencias se leen correctamente y están prolijas? | Referencias de 1 mm en F.SilkS; sin infracciones de serigrafía en el último DRC. | SI |
 | ✅ | ¿Ocultó las referencias de fiduciales y agujeros? | Referencias de H1–H4 ocultas. | SI |
-| ❌ | Para optimizar costos, muchas veces solo se aplica serigrafía de un solo lado, cuando realmente no es necesario aplicarla de ambos lados, o se puede pasar todo a una cara. ¿Analizó este tema? | Serigrafía en ambas caras. Falta documentar el criterio de costo y fabricación. | SI |
+| ✅ | Para optimizar costos, muchas veces solo se aplica serigrafía de un solo lado, cuando realmente no es necesario aplicarla de ambos lados, o se puede pasar todo a una cara. ¿Analizó este tema? | Serigrafía en ambas caras. En la cara superior no habia lugar suficiente para poner los datos de autor, vercion, etc. | SI |
 | ✅ | ¿Agregó el nombre del circuito? | Texto MicroLipo USB-C en B.SilkS. | SI |
 | ✅ | ¿Agregó una fecha o un número de versión? | Texto Rev 0.1 en B.SilkS. | SI |
 | ✅ | ¿Agregó su nombre y/o apellido? | Texto J. Restovich en B.SilkS. | Opcional |
