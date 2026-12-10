@@ -91,13 +91,13 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 
 | PASA | PCB - PISTAS | Comentarios | ¿Se pide en la asignatura? |
 |------|--------------|-------------|-----------------------------|
-| ✅ | ¿Configuró los anchos de pistas que usará en el diseño? | Predefinidos: 0,20 / 0,25 / 0,50 / 0,75 mm. Pistas actuales: 0,25 mm. |  |
-| ✅ | ¿Las pistas que ingresan a los pads tienen el ancho necesario para no deformarlos? | Pistas de 0,25 mm; pads USB de 0,30 mm de ancho mínimo. | SI |
-| ❌ | ¿Utilizó un ancho de pista acorde al tamaño de los pads, a las corrientes involucradas y que supere los límites de fabricación? | Falta justificar 0,25 mm para las corrientes y el fabricante elegidos. | SI |
-| ✅ | ¿Utilizó pistas a 45° siempre que pudo, en vez de pistas a 90° o a cualquier ángulo? | Los 113 segmentos son horizontales, verticales o a 45°. | SI |
+| ✅ | ¿Configuró los anchos de pistas que usará en el diseño? | Predefinidos: 0,20 / 0,25 / 0,50 / 0,75 mm. Utilizados: 0,25 y 0,50 mm. |  |
+| ✅ | ¿Las pistas que ingresan a los pads tienen el ancho necesario para no deformarlos? | Señales USB de 0,25 mm en pads de 0,30 mm; alimentación de 0,50 mm en pads de 0,60 mm o mayores. | SI |
+| ✅ | ¿Utilizó un ancho de pista acorde al tamaño de los pads, a las corrientes involucradas y que supere los límites de fabricación? | VBAT entre CN1 y J1 y alimentación de U1: 0,50 mm. GND por rellenos y pistas; señales de 0,25 mm. Superan el mínimo JLCPCB de 0,10 mm para 1 oz. | SI |
+| ✅ | ¿Utilizó pistas a 45° siempre que pudo, en vez de pistas a 90° o a cualquier ángulo? | Ruteo horizontal, vertical o a 45°. | SI |
 | ❌ | ¿El ruteo está prolijo? Por ejemplo, los trazos no tienen quiebres innecesarios, desprolijidades de trazos, segmentos sueltos, pistas descentradas, etc. | Revisar quiebres y segmentos de 0,007–0,10 mm. | SI |
-| ❌ | Para las pistas que llevan corrientes importantes, ¿realizó el cálculo del ancho necesario? | Falta calcular el ancho para la corriente máxima, considerando JP1. |  |
-| ❌ | Si tiene impedancia controlada, ¿aplicó el ancho necesario y documentó adecuadamente en PCB y en esquemático? | Pendiente evaluar los requisitos de D+/D− y justificar su aplicabilidad. |  |
+| ✅ | Para las pistas que llevan corrientes importantes, ¿realizó el cálculo del ancho necesario? | Calculadora KiCad, IPC-2221: 1 A, ΔT = 10 °C y cobre de 35 µm; ancho externo calculado de 0,3004 mm. Elegido: 0,50 mm. |  |
+| ⬜ | Si tiene impedancia controlada, ¿aplicó el ancho necesario y documentó adecuadamente en PCB y en esquemático? | No aplica: no se utiliza impedancia controlada. |  |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Vías
@@ -114,7 +114,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 |------|-----------------------|-------------|-----------------------------|
 | ❌ | ¿Utilizó el mayor clearance posible que le permite el tipo de diseño? ¿Intentó subirlo? | Default: 0,20 mm. Falta revisar mayores separaciones donde haya espacio. | SI |
 | ❌ | ¿Configuró adecuadamente las reglas de diseño? | Falta contrastar los mínimos, incluida la serigrafía, con el fabricante. | SI |
-| ✅ | ¿Dejó al diseño con cero errores de DRC? | pcb/DRC.rpt (2026-12-10 00:25:14): cero infracciones, conexiones pendientes y errores de huellas; sin exclusiones DRC. | SI |
+| ✅ | ¿Dejó al diseño con cero errores de DRC? | pcb/DRC.rpt (2026-12-10 00:52:17): cero infracciones, conexiones pendientes y errores de huellas; sin exclusiones DRC. | SI |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Serigrafía
