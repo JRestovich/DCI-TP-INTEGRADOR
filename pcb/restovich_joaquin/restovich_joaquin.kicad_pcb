@@ -562,7 +562,7 @@
 		(property "Reference" "J1"
 			(at 0 -2.38 180)
 			(layer "F.SilkS")
-			(uuid "b46e55df-2055-42c5-b5ed-38085560c7e7")
+			(uuid "4dc9f48e-5cee-4af7-a93a-a59b2686b43f")
 			(effects
 				(font
 					(size 1 1)
@@ -574,7 +574,7 @@
 			(at 0 12.54 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ef23d8cd-619c-4b78-a878-7a14a9c512bd")
+			(uuid "4a6d0e0b-c9af-47f2-9ab0-202fbc944129")
 			(effects
 				(font
 					(size 1 1)
@@ -586,7 +586,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9d75f14c-d38e-403f-930d-d144aafa29f2")
+			(uuid "cd3e8595-2684-45e3-8dc7-51c3015cc614")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -598,7 +598,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e94dff0-775a-4f32-8d68-f118b0d1dc39")
+			(uuid "e2cf000a-f92d-41e4-bc1d-efd5ab8891fe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2624,10 +2624,10 @@
 		(at 97.555 130.32 -90)
 		(descr "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf")
 		(tags "usb usb-c 2.0 pd")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at -5.47 -0.97 0)
 			(layer "F.SilkS")
-			(uuid "bcc98b25-0f3a-4c04-bad4-791d45229ad0")
+			(uuid "7c16040e-a895-4c37-a538-566b849e6bee")
 			(effects
 				(font
 					(size 1 1)
@@ -2639,7 +2639,7 @@
 			(at 0 5.1 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d11250ad-1202-4d25-8472-2bc1cb503991")
+			(uuid "81a90d9c-be75-4c61-b229-96234bfa609e")
 			(effects
 				(font
 					(size 1 1)
@@ -2652,7 +2652,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84f745d9-18bd-48cf-9924-6abdbd956ffe")
+			(uuid "e1d1c168-3bd2-4f12-9fe1-c5c461a79c97")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2665,7 +2665,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "452b6ee2-7d46-4e5f-82c8-85370d7c2908")
+			(uuid "9b4df63a-09f4-4799-accc-fa9b7b3152e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3197,10 +3197,10 @@
 		(at 119.375 130.35 90)
 		(descr "JST PH series connector, S2B-PH-SM4-TB (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
-		(property "Reference" "CN2"
+		(property "Reference" "CN1"
 			(at 4.825 -0.85 180)
 			(layer "F.SilkS")
-			(uuid "1a578aa6-7786-40f1-97e1-89d4f3b001c1")
+			(uuid "07ceea46-a88f-463c-a27a-0f4cc92094ca")
 			(effects
 				(font
 					(size 1 1)
@@ -3212,7 +3212,7 @@
 			(at 0 5.8 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02b42f98-8cee-4411-90b6-8cbc0a721e4b")
+			(uuid "442b5e80-9132-4ec2-baba-09eccf7fc1e8")
 			(effects
 				(font
 					(size 1 1)
@@ -3224,7 +3224,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f15ddd9-7a03-4d4f-a4c8-23e4ac2282e8")
+			(uuid "59050eb7-8c40-4bb1-b73e-1f00e3fbbdb8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3236,7 +3236,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d5e0b845-e6ef-4ff3-8d7d-84f5868e0f6f")
+			(uuid "e1d9b89c-f7e8-4725-ba9f-4d51e48f457a")
 			(effects
 				(font
 					(size 1.27 1.27)
