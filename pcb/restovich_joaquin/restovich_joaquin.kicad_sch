@@ -4123,7 +4123,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c5a6ab8-7f24-48cd-97e4-429634b9ba30")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 34.29 83.82 0)
 			(effects
 				(font
@@ -4131,7 +4131,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "USB-C USB2.0"
 			(at 34.29 86.36 0)
 			(effects
 				(font
@@ -4158,6 +4158,24 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 34.29 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "HRO"
+			(at 34.29 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 34.29 106.68 0)
 			(effects
 				(font
@@ -4220,7 +4238,7 @@
 		(instances
 			(project ""
 				(path "/58a96765-b80e-4370-9d87-9da45f6367a6"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -4442,7 +4460,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "SJ1"
+		(property "Value" "Puente de soldadura"
 			(at 94.488 105.41 90)
 			(effects
 				(font
@@ -4579,7 +4597,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CN5"
+		(property "Value" "Header 1x05 2.54mm"
 			(at 149.86 81.2799 0)
 			(effects
 				(font
@@ -4723,7 +4741,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCP73831T-2ACI/OT"
+		(property "Value" "MCP73831"
 			(at 85.598 95.758 0)
 			(effects
 				(font
@@ -4753,6 +4771,24 @@
 			)
 		)
 		(property "Description" "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package"
+			(at 114.3 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 114.3 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "MCP73831T-2ACI/OT"
 			(at 114.3 99.06 0)
 			(effects
 				(font
@@ -5408,7 +5444,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f4088528-6dec-42a5-ae74-6387fda61773")
-		(property "Reference" "CN2"
+		(property "Reference" "CN1"
 			(at 179.578 95.758 0)
 			(effects
 				(font
@@ -5417,7 +5453,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "JSTPH"
+		(property "Value" "JST PH 2 pines"
 			(at 178.816 89.408 0)
 			(effects
 				(font
@@ -5453,6 +5489,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "JST"
+			(at 180.34 93.98 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "S2B-PH-SM4-TB"
+			(at 180.34 93.98 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "93e6b734-61ee-43bb-9253-289cf9bdcd4a")
 		)
@@ -5462,7 +5516,7 @@
 		(instances
 			(project ""
 				(path "/58a96765-b80e-4370-9d87-9da45f6367a6"
-					(reference "CN2")
+					(reference "CN1")
 					(unit 1)
 				)
 			)
