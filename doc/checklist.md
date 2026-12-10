@@ -95,7 +95,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 | ✅ | ¿Las pistas que ingresan a los pads tienen el ancho necesario para no deformarlos? | Señales USB de 0,25 mm en pads de 0,30 mm; alimentación de 0,50 mm en pads de 0,60 mm o mayores. | SI |
 | ✅ | ¿Utilizó un ancho de pista acorde al tamaño de los pads, a las corrientes involucradas y que supere los límites de fabricación? | VBAT entre CN1 y J1 y alimentación de U1: 0,50 mm. GND por rellenos y pistas; señales de 0,25 mm. Superan el mínimo JLCPCB de 0,10 mm para 1 oz. | SI |
 | ✅ | ¿Utilizó pistas a 45° siempre que pudo, en vez de pistas a 90° o a cualquier ángulo? | Ruteo horizontal, vertical o a 45°. | SI |
-| ❌ | ¿El ruteo está prolijo? Por ejemplo, los trazos no tienen quiebres innecesarios, desprolijidades de trazos, segmentos sueltos, pistas descentradas, etc. | Revisar quiebres y segmentos de 0,007–0,10 mm. | SI |
+| ✅ | ¿El ruteo está prolijo? Por ejemplo, los trazos no tienen quiebres innecesarios, desprolijidades de trazos, segmentos sueltos, pistas descentradas, etc. | Revisión visual: sin quiebres ni segmentos extraños. | SI |
 | ✅ | Para las pistas que llevan corrientes importantes, ¿realizó el cálculo del ancho necesario? | Calculadora KiCad, IPC-2221: 1 A, ΔT = 10 °C y cobre de 35 µm; ancho externo calculado de 0,3004 mm. Elegido: 0,50 mm. |  |
 | ⬜ | Si tiene impedancia controlada, ¿aplicó el ancho necesario y documentó adecuadamente en PCB y en esquemático? | No aplica: no se utiliza impedancia controlada. |  |
 | — | Comentarios libres del alumno: |  |  |
