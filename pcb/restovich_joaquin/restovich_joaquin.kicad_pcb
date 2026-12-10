@@ -481,7 +481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/386/xRxCzzzSxxN-RC_ST_11635-B.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -506,6 +506,58 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e10caad-da06-4571-985d-e132b2d1f22c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC005SAAN-RC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8223c6ed-172c-4abd-b4e6-80066dce2cc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "35-PRPC005SAAN-RC-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c322a295-600a-4624-868c-bdb4fafbcc63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC005SAAN-RC/2775249"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "296f1ac8-9c72-41cb-b53b-04805b6d47c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8de92d8f-e61c-4444-9433-c348094cf49f")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -739,7 +791,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/281/1/GRM21BR61C106KE15_01A-1986960.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -764,6 +816,58 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c7c1d1f-5369-4a38-be1e-48bf1c701aa1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63972156-e64c-43e3-851f-09d475ae5d64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "490-3886-1-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb92cd53-71a9-4d17-9d79-4104d16186b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/es/products/detail/murata-electronics/GRM21BR61C106KE15L/965928"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a4b7466-3c8e-4bd1-86e0-28db5d2794dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/22b1f571-b8b2-4377-b3df-8d40584cea3c")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -881,7 +985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/apg1005sec-e-t.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -919,6 +1023,58 @@
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property "Manufacturer" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bebe7562-6dfd-439a-8f26-b03eadb0bb5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "APG1005SEC/E-T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41417e32-1b48-42cd-92b2-9f40d1f8e68e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "754-1812-1-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02be5919-a86d-41b8-8de1-c9a410414b58")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/kingbright/APG1005SEC-E-T/4764967"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4bbecb6-b761-4916-9c1c-d5d970fd71e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1ada5fc6-bdc0-40fa-8ac9-fc80057443f1")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1049,7 +1205,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1074,6 +1230,58 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1243a98f-5245-41d6-8471-523ce3490ecd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed91c754-b11e-4d3d-b6d8-733f473c8bf2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "311-470HRCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "693acea0-69de-489d-a2f6-a597a55c4442")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07470RL/727256"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8100d1a-08f0-4874-9f19-8c8e61647909")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e82c86cd-9936-4b2d-b90e-92f86cc17cc9")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1292,7 +1500,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1317,6 +1525,58 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89752bbb-5859-45f6-9959-d8cd9e7e728c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K1L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffda2485-01f5-497e-a9ba-718988422eb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "311-5.10KHRCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddb641b3-1e0d-48f2-b7d5-ecacca513313")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6581094-3384-4fed-8700-96a58e06de69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2d5277e3-9f2b-4138-be64-850905140462")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1434,7 +1694,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/APHHS1005CGCK.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1472,6 +1732,58 @@
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property "Manufacturer" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "456a84fb-cae6-468d-94e5-95f6cdb69dd5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "APHHS1005CGCK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bac5d04-a518-4aae-bd88-998a9fa9e043")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "754-1101-1-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7691b098-4ec4-4296-a085-8e2864f7534e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/kingbright/APHHS1005CGCK/1747818"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cf32602-b3c1-40dc-a4ca-2698cb38ad28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/dee90d6c-5b37-45ce-a7ff-5a7d2804ccba")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1602,7 +1914,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1627,6 +1939,58 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59014fd7-23c8-4ba3-9c87-a78059946607")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-072K2L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c73160f-73a7-40c7-aebe-8dca14643614")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "311-2.20KHRCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3c3a878-45ed-4768-a2fc-092695803120")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-072K2L/727016"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "165a7be4-77d2-48a9-a4a1-3b14dd0700b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5db1fe28-202f-40a5-90d1-eeee1c2718c7")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1916,7 +2280,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1941,6 +2305,58 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b05fb87f-9d74-48d3-9656-d1c42b41d1fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K1L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ad41a66-5e61-452e-9afe-6c51bc8922b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "311-5.10KHRCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a8e88bb-122c-4330-83c7-610ae9cc85a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17b11b7e-e75e-46c7-8558-2a4fc0aa712e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d56dd817-1985-4f40-b903-29d40536744d")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -2058,7 +2474,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2109,6 +2525,32 @@
 			)
 		)
 		(property ki_fp_filters "SOT?23*")
+		(property "DigiKey PN" "MCP73831T-2ACI/OTCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4c1b80f-a76a-455f-9776-0618978f9225")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ACI-OT/964301"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0403c3b5-e7e9-4b15-8f6a-2940c6dd136b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/957cdd40-02d8-494c-8324-ecc5305c3bda")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -2473,7 +2915,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "${KIPRJMOD}/../../info/GCT_USB4105.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2499,7 +2941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HRO"
+		(property "Manufacturer" "GCT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2512,7 +2954,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C-31-M-12"
+		(property "MPN" "USB4105-GF-A"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2526,6 +2968,45 @@
 			)
 		)
 		(property ki_fp_filters "USB*C*Receptacle*")
+		(property "DigiKey PN" "2073-USB4105-GF-ACT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90c58e67-6227-47a2-b48d-949fb95b6db2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d89107b9-5e98-44db-ba24-d0784b272a71")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Procurement Note" "Seleccionado GCT USB4105-GF-A conservando la huella HRO existente. Compatibilidad mecanica pendiente de verificar: GCT recomienda ranuras de 0.60 x 1.40 mm en el par junto a la boca; el PCB tiene 0.60 x 1.20 mm. El modelo 3D existente corresponde al HRO."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c569b0ef-d40e-4e52-92d0-a8f615cc0c3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c5a6ab8-7f24-48cd-97e4-429634b9ba30")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -2930,7 +3411,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2955,6 +3436,58 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b5fcfc1-37b6-4fd4-962f-a89b36e5e5e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2bb4c3d-ef06-4887-be06-e774e7eabcfe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "311-10.0KHRCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f120a778-f31e-48e9-95dd-23ad05a0b8b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5040f683-743d-4246-9aa0-9246adc4a9b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d606c9b5-03a3-4c21-8431-96540c776f11")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -3072,7 +3605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "${KIPRJMOD}/../../info/ePH.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3123,6 +3656,32 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "DigiKey PN" "455-S2B-PH-SM4-TBCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a04613d3-8ead-449c-8ab8-1d7f2c526ce1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-SM4-TB-LF-SN/926655"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07837df0-1f4a-4ef1-8b15-1a6dc58d61f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/f4088528-6dec-42a5-ae74-6387fda61773")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -3585,7 +4144,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3610,6 +4169,58 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecadd358-37ec-445c-acfc-7ec17c685645")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "129021ac-a174-4384-8bd4-01b7ac5e706b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "311-470HRCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3be4bb4-bc10-4f98-a6d7-9dd4584227f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07470RL/727256"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35226880-bf70-4f52-9881-a41b1757cd9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7a01e14b-ae0f-4a7f-a49f-b672e21fdb4c")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -3727,7 +4338,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/281/1/GRM21BR61C106KE15_01A-1986960.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3752,6 +4363,58 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abba84c7-a64d-4f8c-9e55-57a256505e6c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61C106KE15L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b12ecc03-375f-4c27-8cd5-659d6366361c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" "490-3886-1-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17717b9f-96eb-4a58-95b2-791458f888a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" "https://www.digikey.com/es/products/detail/murata-electronics/GRM21BR61C106KE15L/965928"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55c5c4d4-433b-49d1-bfea-2a4fc6f023a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ad735285-ce10-4564-8a4d-de956c2415fe")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")

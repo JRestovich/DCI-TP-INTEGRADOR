@@ -479,7 +479,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.25,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -598,6 +598,36 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "hola",
+          "name": "hola",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey PN",
+          "name": "DigiKey PN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey URL",
+          "name": "DigiKey URL",
           "show": false
         }
       ],
