@@ -570,7 +570,7 @@
 				)
 			)
 		)
-		(property "Value" "CN5"
+		(property "Value" "Header 1x05 2.54mm"
 			(at 0 12.54 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1935,7 +1935,7 @@
 				)
 			)
 		)
-		(property "Value" "SJ1"
+		(property "Value" "Bridge"
 			(at 0 1.9 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2249,7 +2249,7 @@
 				)
 			)
 		)
-		(property "Value" "MCP73831T-2ACI/OT"
+		(property "Value" "MCP73831"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2635,7 +2635,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "USB-C USB2.0"
 			(at 0 5.1 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3208,7 +3208,7 @@
 				)
 			)
 		)
-		(property "Value" "JSTPH"
+		(property "Value" "JST PH 2 pines"
 			(at 0 5.8 90)
 			(layer "F.Fab")
 			(hide yes)
