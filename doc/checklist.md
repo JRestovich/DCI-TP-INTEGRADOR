@@ -53,20 +53,20 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 |------|----------------------|-------------|-----------------------------|
 | ✅ | ¿El rótulo del PCB tiene información similar al esquemático? | Coinciden título, autor, revisión y licencia. Corregir «Limor Frie.» por «Limor Fried». | SI |
 | ✅ | ¿Tiene notas adicionales con la terminación superficial elegida? | ENIG configurado y anotado en Dwgs.User. | SI |
-| ✅ | ¿Tiene notas adicionales con las grillas utilizadas, o las principales que utilizó? | Grillas rápidas anotadas: 0,5 mm, 0,25 mm y «0.1» (falta unidad). Sin historial por operación. | SI |
+| ✅ | ¿Tiene notas adicionales con las grillas utilizadas, o las principales que utilizó? | Contorno: 1 mm, con origen en la esquina superior izquierda documentado. Grillas rápidas anotadas; falta unidad en «0.1». | SI |
 | ⬜ | Si es un multicapa, ¿colocó notas con la información del stackup? | No aplica: dos capas de cobre, sin capas internas. | SI |
 | ✅ | ¿Colocó en las notas qué fabricante consideró? | JLCPCB, dos capas, FR-4 y ENIG anotados. Corregir el encabezado «FICANTE DE REFERECIA». | SI |
-| ✅ | ¿Dibujó las cotas de las dimensiones principales del PCB (alto y ancho)? | Cotas de 32 × 22 mm en Dwgs.User. | SI |
+| ✅ | ¿Dibujó las cotas de las dimensiones principales del PCB (alto y ancho)? | Cotas de 33 × 22 mm en Dwgs.User. | SI |
 
 ## PCB - Borde
 
 | PASA | PCB - BORDE | Comentarios | ¿Se pide en la asignatura? |
 |------|-------------|-------------|-----------------------------|
 | ✅ | ¿El borde del PCB lo dibujó usando la capa adecuada para tal fin? | Contorno rectangular cerrado en Edge.Cuts. | SI |
-| ❌ | ¿El borde del PCB coincide con la grilla más grande que dice haber utilizado? Por ejemplo, 1 mm o 0,5 mm. | Contorno fuera de la grilla declarada. Falta documentar el origen o ajustar su coincidencia. | SI |
-| ✅ | ¿El tamaño del PCB tiene dimensiones coherentes? | 32 × 22 mm, con distribución acorde al tamaño. | SI |
-| ❌ | ¿Dibujó el margen de seguridad al borde del PCB? Se sugiere por lo menos 0,5 mm. | Regla cobre-borde de 0,5 mm; falta dibujar la guía interior. | SI |
-| ❌ | ¿Dibujó un margen de seguridad para que los componentes y las estructuras de cobre no estén demasiado cerca del borde? | Falta dibujar la guía de seguridad para componentes y cobre. | SI |
+| ✅ | ¿El borde del PCB coincide con la grilla más grande que dice haber utilizado? Por ejemplo, 1 mm o 0,5 mm. | Grilla de 1 mm con origen (92,9625; 119,93) mm en la esquina superior izquierda, guardado y documentado. | SI |
+| ✅ | ¿El tamaño del PCB tiene dimensiones coherentes? | 33 × 22 mm, con distribución acorde al tamaño. | SI |
+| ❌ | ¿Dibujó el margen de seguridad al borde del PCB? Se sugiere por lo menos 0,5 mm. | Guía dibujada; ajustar el margen inferior de 0,43 mm y el derecho de 0,4625 mm a 0,5 mm. | SI |
+| ❌ | ¿Dibujó un margen de seguridad para que los componentes y las estructuras de cobre no estén demasiado cerca del borde? | Guía dibujada; ajustar márgenes y revisar componentes y cobre. | SI |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Distribución
