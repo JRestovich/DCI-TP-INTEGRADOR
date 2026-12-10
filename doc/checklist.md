@@ -105,7 +105,7 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 | PASA | PCB - VÍAS | Comentarios | ¿Se pide en la asignatura? |
 |------|------------|-------------|-----------------------------|
 | ✅ | ¿Configuró las vías que utilizará en el diseño? | Tres vías F.Cu–B.Cu de 0,60/0,30 mm, con redes asignadas. | SI |
-| ❌ | ¿Las vías tienen un tamaño adecuado? ¿Analizó los límites de fabricación y las recomendaciones de IPC? | Anillo nominal de 0,15 mm. Falta comparar con límites del fabricante y recomendaciones IPC. | SI |
+| ✅ | ¿Las vías tienen un tamaño adecuado? ¿Analizó los límites de fabricación y las recomendaciones de IPC? | Verificación satisfactoria con la calculadora de vías de KiCad. Diámetros 0,60/0,30 mm y anillo nominal de 0,15 mm; cumplen las capacidades de JLCPCB. | SI |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Clearance y DRC
