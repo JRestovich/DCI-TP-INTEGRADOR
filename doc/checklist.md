@@ -112,9 +112,9 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 
 | PASA | PCB - CLEARANCE Y DRC | Comentarios | ¿Se pide en la asignatura? |
 |------|-----------------------|-------------|-----------------------------|
-| ❌ | ¿Utilizó el mayor clearance posible que le permite el tipo de diseño? ¿Intentó subirlo? | Default: 0,20 mm. Falta revisar mayores separaciones donde haya espacio. | SI |
+| ✅ | ¿Utilizó el mayor clearance posible que le permite el tipo de diseño? ¿Intentó subirlo? | Clearance general de 0,20 mm, condicionado por el USB-C y unificado para toda la placa. Probado y descartado 0,25 mm. | SI |
 | ❌ | ¿Configuró adecuadamente las reglas de diseño? | Falta contrastar los mínimos, incluida la serigrafía, con el fabricante. | SI |
-| ✅ | ¿Dejó al diseño con cero errores de DRC? | pcb/DRC.rpt (2026-12-10 00:52:17): cero infracciones, conexiones pendientes y errores de huellas; sin exclusiones DRC. | SI |
+| ✅ | ¿Dejó al diseño con cero errores de DRC? | Cero infracciones, conexiones pendientes y errores de huellas; sin exclusiones DRC. | SI |
 | — | Comentarios libres del alumno: |  |  |
 
 ## PCB - Serigrafía
