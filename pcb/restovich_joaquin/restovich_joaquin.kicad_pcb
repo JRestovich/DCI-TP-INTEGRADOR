@@ -203,6 +203,32 @@
 				)
 			)
 		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ad67a5f-4399-4351-af35-2296eecf6cb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce15d0dd-d778-4c05-a56d-0478b3f81332")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/60d1ddb5-0669-4a5d-a185-41a6c09be08a")
 		(sheetname "/")
@@ -247,6 +273,134 @@
 			(drill 2.1)
 			(layers "*.Cu" "*.Mask")
 			(uuid "41428581-be29-43df-8be8-63517db95ef3")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Fiducial:Fiducial_0.5mm_Mask1.5mm"
+		(layer "F.Cu")
+		(uuid "1630536f-ef24-4e49-b6d5-439b6a5dc342")
+		(at 99.7125 139.68)
+		(descr "Fiducial, circular marking, 0.5mm bare copper, 1.5mm soldermask opening")
+		(tags "fiducial")
+		(property "Reference" "FID2"
+			(at 0 -1.7 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7a70a1cc-c8b5-470d-9a92-6bace4be3716")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 1.7 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56a49293-9c5d-4a31-9efa-7a3afcfddae3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1126fcd-32ef-43d7-bd13-f0b486695690")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e1da3fb-2178-4c4c-88d7-49cc62d65924")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "182dde89-3967-4859-9041-a0a55d807bea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "194428b4-67dd-40f1-bfcb-012b588bc3de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/c1448537-a21b-491d-adb3-c36c8575d696")
+		(sheetname "/")
+		(sheetfile "restovich_joaquin.kicad_sch")
+		(attr smd exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "2f081b0b-faf6-461f-8018-4ff5a8e2fd47")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.75 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a13ceb9e-0995-42ad-b76e-3a1f7dec8c15")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0f1524a5-1aec-4ba6-942d-39d9d61ed5f3")
+			(effects
+				(font
+					(size 0.38 0.38)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 0.5 0.5)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "412ac3c0-5e27-4cc0-b293-e16a122e0f0b")
 		)
 		(embedded_fonts no)
 	)
@@ -300,6 +454,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e12e68d-eacd-4806-a8e4-e34d3f2c1597")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3220edb-38b0-4ff0-bc5d-1bce3b6aa017")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -405,6 +585,32 @@
 				)
 			)
 		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5e1049a-b162-402b-817e-cc4df5ba07bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e81cbae5-66f3-47e5-b9f2-d884c9531349")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/6e4b1be9-bc8c-4d7d-afd9-ed33d9349211")
 		(sheetname "/")
@@ -505,7 +711,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
 		(property "Manufacturer" "Sullins Connector Solutions"
 			(at 0 0 0)
 			(unlocked yes)
@@ -558,6 +763,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8de92d8f-e61c-4444-9433-c348094cf49f")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -815,7 +1021,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
 		(property "Manufacturer" "Murata Electronics"
 			(at 0 0 0)
 			(unlocked yes)
@@ -868,6 +1073,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/22b1f571-b8b2-4377-b3df-8d40584cea3c")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1022,7 +1228,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(property "Manufacturer" "Kingbright"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1075,6 +1280,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/1ada5fc6-bdc0-40fa-8ac9-fc80057443f1")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1229,7 +1435,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1282,6 +1487,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/e82c86cd-9936-4b2d-b90e-92f86cc17cc9")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1424,6 +1630,32 @@
 				)
 			)
 		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92ac026e-e387-4bce-8793-3f60a4052bc0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df12d8e7-831a-4a5e-be99-b407c5e5c677")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/27dd63fe-1262-4285-a165-5eee0e63bba7")
 		(sheetname "/")
@@ -1524,7 +1756,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1577,6 +1808,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/2d5277e3-9f2b-4138-be64-850905140462")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1665,6 +1897,134 @@
 			)
 		)
 	)
+	(footprint "Fiducial:Fiducial_0.5mm_Mask1.5mm"
+		(layer "F.Cu")
+		(uuid "86086040-2c52-4ad9-b8d7-253350f406c8")
+		(at 99.9625 122.18)
+		(descr "Fiducial, circular marking, 0.5mm bare copper, 1.5mm soldermask opening")
+		(tags "fiducial")
+		(property "Reference" "FID1"
+			(at 0 -1.7 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c71b6c58-c9ac-4d3e-bf4f-5b591c320ede")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 1.7 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed7e975c-2296-48f2-90c6-46a865b71e03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5eb775c2-38df-4fcc-bacc-fcf16703d4d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c704c0b-eb80-40a0-b001-480cbcacef6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20fe5a63-d37d-4b4c-a8b3-30e2e614faa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72a0f1dd-8cad-4a4b-938c-9e3789e82575")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/3f072bca-901d-4c0a-a01c-c280dee79000")
+		(sheetname "/")
+		(sheetfile "restovich_joaquin.kicad_sch")
+		(attr smd exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "be63701c-dbae-4149-8f58-89c8b021eb60")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.75 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a4d9b7ac-60fe-4c26-8342-00dabda71dfa")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9e193633-dfe4-4148-ad97-16be0c411046")
+			(effects
+				(font
+					(size 0.38 0.38)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 0.5 0.5)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "2b792ca6-b4e0-41dc-92a6-809a68729d40")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "LED_SMD:LED_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "86eb0303-543e-4850-82e9-bc5a1489a566")
@@ -1731,7 +2091,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(property "Manufacturer" "Kingbright"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1784,6 +2143,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/dee90d6c-5b37-45ce-a7ff-5a7d2804ccba")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -1938,7 +2298,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1991,6 +2350,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/5db1fe28-202f-40a5-90d1-eeee1c2718c7")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -2134,6 +2494,32 @@
 				)
 			)
 		)
+		(property "DigiKey PN" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8989694-fdf4-4bf4-be1c-8bb7a1a8092d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c61a9899-8b07-4ae2-bdff-fc9ce8c3dadf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/7d46e0fe-c132-4972-946c-9eca2e465abc")
 		(sheetname "/")
@@ -2251,6 +2637,134 @@
 		)
 		(embedded_fonts no)
 	)
+	(footprint "Fiducial:Fiducial_0.5mm_Mask1.5mm"
+		(layer "F.Cu")
+		(uuid "8e967862-2a8c-41ad-a36b-b128d6a660a8")
+		(at 119.2125 139.68)
+		(descr "Fiducial, circular marking, 0.5mm bare copper, 1.5mm soldermask opening")
+		(tags "fiducial")
+		(property "Reference" "FID3"
+			(at 0 -1.7 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d1d56780-667d-42d9-84bd-35de7432a0f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 1.7 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "545400ef-1225-4a0d-8576-63ab2c2a85ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "320a90e9-fccc-4b27-a40d-6f4c4b728f87")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "799eceb4-9e9b-44c1-b148-c473f4a3e7ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey PN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "541c612f-ea29-4b8d-8ae9-f5d711ba869e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DigiKey URL" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4324b436-9212-43b0-8368-82736b39513b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/765382e1-4d19-4543-8c07-4246153691c2")
+		(sheetname "/")
+		(sheetfile "restovich_joaquin.kicad_sch")
+		(attr smd exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b7d96d9f-2d2f-4501-88e8-fc25ea8734ab")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.75 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "81fe4530-cea1-46f0-a656-5984400ec37a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e03dad2b-2280-45b1-adbe-ddca351010aa")
+			(effects
+				(font
+					(size 0.38 0.38)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 0.5 0.5)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "47c51247-d2ab-4ddf-aba1-9c28670f0f61")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9da1508a-015f-48a3-bcbb-23e74cfd5987")
@@ -2304,7 +2818,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -2357,6 +2870,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/d56dd817-1985-4f40-b903-29d40536744d")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -2524,7 +3038,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
 		(property "DigiKey PN" "MCP73831T-2ACI/OTCT-ND"
 			(at 0 0 0)
 			(unlocked yes)
@@ -2551,6 +3064,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/957cdd40-02d8-494c-8324-ecc5305c3bda")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -2967,7 +3481,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "USB*C*Receptacle*")
 		(property "DigiKey PN" "2073-USB4105-GF-ACT-ND"
 			(at 0 0 0)
 			(unlocked yes)
@@ -3007,6 +3520,20 @@
 				)
 			)
 		)
+		(property "hola" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0abaf67d-4fb2-473f-94c6-7f73a73d4277")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/6c5a6ab8-7f24-48cd-97e4-429634b9ba30")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -3435,7 +3962,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -3488,6 +4014,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/d606c9b5-03a3-4c21-8431-96540c776f11")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -3655,7 +4182,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
 		(property "DigiKey PN" "455-S2B-PH-SM4-TBCT-ND"
 			(at 0 0 0)
 			(unlocked yes)
@@ -3682,6 +4208,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/f4088528-6dec-42a5-ae74-6387fda61773")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -4168,7 +4695,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4221,6 +4747,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7a01e14b-ae0f-4a7f-a49f-b672e21fdb4c")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
@@ -4362,7 +4889,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
 		(property "Manufacturer" "Murata Electronics"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4415,6 +4941,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/ad735285-ce10-4564-8a4d-de956c2415fe")
 		(sheetname "/")
 		(sheetfile "restovich_joaquin.kicad_sch")
