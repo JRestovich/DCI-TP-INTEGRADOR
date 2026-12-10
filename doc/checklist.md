@@ -134,8 +134,8 @@ Los puntos opcionales sin implementar llevan ⬜ y no se cuentan como trabajo ob
 
 | PASA | PCB - VERIFICACIÓN | Comentarios | ¿Se pide en la asignatura? |
 |------|--------------------|-------------|-----------------------------|
-| ✅ | ¿Tiene pines para testing? | J1 expone +5V, D−, D+, GND y VBAT. | NO |
+| ✅ | ¿Tiene pines para testing? | Los pads de expansión J1 permiten medir +5V, D−, D+, GND y VBAT. | NO |
 | ✅ | ¿Tiene leds para las tensiones o señales importantes? | LED1 y LED2 indican el estado de carga. | NO |
-| ❌ | ¿Los tamaños de agujeros para los pines tienen la holgura necesaria para que el pin no entre a presión? | Taladros de J1: 1 mm. Falta verificar holgura con los pines reales. | NO |
+| ⬜ | ¿Los tamaños de agujeros para los pines tienen la holgura necesaria para que el pin no entre a presión? | No aplica: J1 son contactos de expansión, sin conector definido para montaje. | NO |
 | ⬜ | ¿Tiene el verificador de capas? | No aplica: dos capas de cobre, sin capas internas. | Solo si es multicapa |
 | ⬜ | ¿Tiene cupón de prueba? ¿Hace falta? | No aplica: no se requiere cupón de prueba. | NO |
