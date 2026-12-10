@@ -4213,6 +4213,18 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "NOTAS DE FABRICACIÓN\n1. Terminación superficial: ENIG.\n\nGRILLAS UTILIZADAS\nGrillas rápidas: 0,5 mm, 0,25 mm y 0.1.\n\nFABRICANTE DE REFERECIA\nEmpresa: JLCPCB.\nServicio considerado: PCB de 2 capas, FR-4,\ncon terminación superficial ENIG."
+		(at 134.15 135.475 0)
+		(layer "Dwgs.User")
+		(uuid "2b57ea2b-701d-4c0d-91cf-14c9e08bcaf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(dimension
 		(type orthogonal)
 		(layer "Dwgs.User")
